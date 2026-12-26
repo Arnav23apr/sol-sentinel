@@ -1,400 +1,400 @@
 {
- "ts": 1798256622,
- "generated_utc": "2026-12-26 03:43 UTC",
+ "ts": 1798281754,
+ "generated_utc": "2026-12-26 10:42 UTC",
  "errors": {},
  "stale_sections": [],
  "network": {
   "health": "ok",
   "node_version": "4.5.1",
-  "slot": 486051236,
-  "block_height": 464051247,
-  "tx_count_total": 572850414564,
+  "slot": 486167574,
+  "block_height": 464167529,
+  "tx_count_total": 572892255715,
   "perf_samples": [
    {
-    "slot": 486051074,
-    "tps": 1687.0,
-    "true_tps": 1687.0,
-    "slot_time_ms": 213.5
-   },
-   {
-    "slot": 486050793,
-    "tps": 1707.6,
-    "true_tps": 1707.6,
-    "slot_time_ms": 215.8
-   },
-   {
-    "slot": 486050515,
-    "tps": 1679.3,
-    "true_tps": 1679.3,
-    "slot_time_ms": 219.8
-   },
-   {
-    "slot": 486050242,
-    "tps": 1387.3,
-    "true_tps": 1387.3,
+    "slot": 486167467,
+    "tps": 1262.0,
+    "true_tps": 1262.0,
     "slot_time_ms": 212.8
    },
    {
-    "slot": 486049960,
-    "tps": 1551.7,
-    "true_tps": 1551.7,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486049685,
-    "tps": 1893.4,
-    "true_tps": 1893.4,
-    "slot_time_ms": 216.6
-   },
-   {
-    "slot": 486049408,
-    "tps": 2082.3,
-    "true_tps": 2082.3,
-    "slot_time_ms": 212.0
-   },
-   {
-    "slot": 486049125,
-    "tps": 1890.3,
-    "true_tps": 1890.3,
-    "slot_time_ms": 217.4
-   },
-   {
-    "slot": 486048849,
-    "tps": 1767.7,
-    "true_tps": 1767.7,
+    "slot": 486167185,
+    "tps": 1305.2,
+    "true_tps": 1305.2,
     "slot_time_ms": 213.5
    },
    {
-    "slot": 486048568,
-    "tps": 1797.9,
-    "true_tps": 1797.9,
+    "slot": 486166904,
+    "tps": 1766.0,
+    "true_tps": 1766.0,
+    "slot_time_ms": 214.3
+   },
+   {
+    "slot": 486166624,
+    "tps": 1817.5,
+    "true_tps": 1817.5,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486166347,
+    "tps": 1738.0,
+    "true_tps": 1738.0,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486166070,
+    "tps": 2111.5,
+    "true_tps": 2111.5,
+    "slot_time_ms": 213.5
+   },
+   {
+    "slot": 486165789,
+    "tps": 1680.8,
+    "true_tps": 1680.8,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486165512,
+    "tps": 1322.5,
+    "true_tps": 1322.5,
+    "slot_time_ms": 212.0
+   },
+   {
+    "slot": 486165229,
+    "tps": 1429.5,
+    "true_tps": 1429.5,
+    "slot_time_ms": 214.3
+   },
+   {
+    "slot": 486164949,
+    "tps": 1807.5,
+    "true_tps": 1807.5,
+    "slot_time_ms": 212.8
+   },
+   {
+    "slot": 486164667,
+    "tps": 1761.7,
+    "true_tps": 1761.7,
+    "slot_time_ms": 212.8
+   },
+   {
+    "slot": 486164385,
+    "tps": 2015.7,
+    "true_tps": 2015.7,
+    "slot_time_ms": 215.8
+   },
+   {
+    "slot": 486164107,
+    "tps": 1801.2,
+    "true_tps": 1801.2,
+    "slot_time_ms": 212.0
+   },
+   {
+    "slot": 486163824,
+    "tps": 1818.0,
+    "true_tps": 1818.0,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486163547,
+    "tps": 1618.6,
+    "true_tps": 1618.6,
+    "slot_time_ms": 223.9
+   },
+   {
+    "slot": 486163279,
+    "tps": 1677.5,
+    "true_tps": 1677.5,
+    "slot_time_ms": 215.1
+   },
+   {
+    "slot": 486163000,
+    "tps": 1463.9,
+    "true_tps": 1463.9,
+    "slot_time_ms": 221.4
+   },
+   {
+    "slot": 486162729,
+    "tps": 2043.0,
+    "true_tps": 2043.0,
+    "slot_time_ms": 211.3
+   },
+   {
+    "slot": 486162445,
+    "tps": 1680.9,
+    "true_tps": 1680.9,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486162168,
+    "tps": 1995.1,
+    "true_tps": 1995.1,
+    "slot_time_ms": 219.0
+   },
+   {
+    "slot": 486161894,
+    "tps": 1558.5,
+    "true_tps": 1558.5,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486161617,
+    "tps": 1613.5,
+    "true_tps": 1613.5,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486161340,
+    "tps": 1758.6,
+    "true_tps": 1758.6,
     "slot_time_ms": 222.2
    },
    {
-    "slot": 486048298,
-    "tps": 1682.3,
-    "true_tps": 1682.3,
+    "slot": 486161070,
+    "tps": 1899.5,
+    "true_tps": 1899.5,
     "slot_time_ms": 212.0
    },
    {
-    "slot": 486048015,
-    "tps": 1439.4,
-    "true_tps": 1439.4,
-    "slot_time_ms": 215.1
-   },
-   {
-    "slot": 486047736,
-    "tps": 1449.8,
-    "true_tps": 1449.8,
-    "slot_time_ms": 212.0
-   },
-   {
-    "slot": 486047453,
-    "tps": 1620.3,
-    "true_tps": 1620.3,
+    "slot": 486160787,
+    "tps": 1683.7,
+    "true_tps": 1683.7,
     "slot_time_ms": 217.4
    },
    {
-    "slot": 486047177,
-    "tps": 1524.1,
-    "true_tps": 1524.1,
+    "slot": 486160511,
+    "tps": 1803.8,
+    "true_tps": 1803.8,
     "slot_time_ms": 218.2
    },
    {
-    "slot": 486046902,
-    "tps": 1538.6,
-    "true_tps": 1538.6,
-    "slot_time_ms": 217.4
+    "slot": 486160236,
+    "tps": 2083.1,
+    "true_tps": 2083.1,
+    "slot_time_ms": 213.5
    },
    {
-    "slot": 486046626,
-    "tps": 1791.9,
-    "true_tps": 1791.9,
+    "slot": 486159955,
+    "tps": 1894.5,
+    "true_tps": 1894.5,
+    "slot_time_ms": 218.2
+   },
+   {
+    "slot": 486159680,
+    "tps": 1437.7,
+    "true_tps": 1437.7,
+    "slot_time_ms": 213.5
+   },
+   {
+    "slot": 486159399,
+    "tps": 1361.8,
+    "true_tps": 1361.8,
+    "slot_time_ms": 215.1
+   },
+   {
+    "slot": 486159120,
+    "tps": 1681.3,
+    "true_tps": 1681.3,
     "slot_time_ms": 212.8
    },
    {
-    "slot": 486046344,
-    "tps": 1578.2,
-    "true_tps": 1578.2,
-    "slot_time_ms": 215.1
+    "slot": 486158838,
+    "tps": 1700.7,
+    "true_tps": 1700.7,
+    "slot_time_ms": 215.8
    },
    {
-    "slot": 486046065,
-    "tps": 1693.7,
-    "true_tps": 1693.7,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486045790,
-    "tps": 1469.0,
-    "true_tps": 1469.0,
+    "slot": 486158560,
+    "tps": 1817.4,
+    "true_tps": 1817.4,
     "slot_time_ms": 216.6
    },
    {
-    "slot": 486045513,
-    "tps": 1501.3,
-    "true_tps": 1501.3,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486045239,
-    "tps": 2413.1,
-    "true_tps": 2413.1,
-    "slot_time_ms": 213.5
-   },
-   {
-    "slot": 486044958,
-    "tps": 2078.2,
-    "true_tps": 2078.2,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486044683,
-    "tps": 1772.8,
-    "true_tps": 1772.8,
+    "slot": 486158283,
+    "tps": 2454.0,
+    "true_tps": 2454.0,
     "slot_time_ms": 217.4
    },
    {
-    "slot": 486044407,
-    "tps": 1988.5,
-    "true_tps": 1988.5,
-    "slot_time_ms": 220.6
-   },
-   {
-    "slot": 486044135,
-    "tps": 2010.6,
-    "true_tps": 2010.6,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486043860,
-    "tps": 1872.7,
-    "true_tps": 1872.7,
+    "slot": 486158007,
+    "tps": 1970.5,
+    "true_tps": 1970.5,
     "slot_time_ms": 216.6
    },
    {
-    "slot": 486043583,
-    "tps": 1823.2,
-    "true_tps": 1823.2,
-    "slot_time_ms": 220.6
-   },
-   {
-    "slot": 486043311,
-    "tps": 1620.5,
-    "true_tps": 1620.5,
+    "slot": 486157730,
+    "tps": 1942.3,
+    "true_tps": 1942.3,
     "slot_time_ms": 218.2
    },
    {
-    "slot": 486043036,
-    "tps": 2109.8,
-    "true_tps": 2109.8,
-    "slot_time_ms": 215.8
+    "slot": 486157455,
+    "tps": 1695.5,
+    "true_tps": 1695.5,
+    "slot_time_ms": 212.8
    },
    {
-    "slot": 486042758,
-    "tps": 1850.4,
-    "true_tps": 1850.4,
-    "slot_time_ms": 214.3
-   },
-   {
-    "slot": 486042478,
-    "tps": 2244.7,
-    "true_tps": 2244.7,
-    "slot_time_ms": 215.1
-   },
-   {
-    "slot": 486042199,
-    "tps": 1855.1,
-    "true_tps": 1855.1,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486041924,
-    "tps": 1739.4,
-    "true_tps": 1739.4,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486041650,
-    "tps": 1946.0,
-    "true_tps": 1946.0,
-    "slot_time_ms": 206.9
-   },
-   {
-    "slot": 486041360,
-    "tps": 1466.5,
-    "true_tps": 1466.5,
-    "slot_time_ms": 215.1
-   },
-   {
-    "slot": 486041081,
-    "tps": 1791.0,
-    "true_tps": 1791.0,
-    "slot_time_ms": 215.1
-   },
-   {
-    "slot": 486040802,
-    "tps": 1760.7,
-    "true_tps": 1760.7,
-    "slot_time_ms": 219.8
-   },
-   {
-    "slot": 486040529,
-    "tps": 1681.8,
-    "true_tps": 1681.8,
-    "slot_time_ms": 215.8
-   },
-   {
-    "slot": 486040251,
-    "tps": 1663.7,
-    "true_tps": 1663.7,
-    "slot_time_ms": 219.8
-   },
-   {
-    "slot": 486039978,
-    "tps": 1870.0,
-    "true_tps": 1870.0,
-    "slot_time_ms": 217.4
-   },
-   {
-    "slot": 486039702,
-    "tps": 1789.7,
-    "true_tps": 1789.7,
-    "slot_time_ms": 215.8
-   },
-   {
-    "slot": 486039424,
-    "tps": 2356.1,
-    "true_tps": 2356.1,
-    "slot_time_ms": 220.6
-   },
-   {
-    "slot": 486039152,
-    "tps": 2057.4,
-    "true_tps": 2057.4,
+    "slot": 486157173,
+    "tps": 1600.5,
+    "true_tps": 1600.5,
     "slot_time_ms": 213.5
    },
    {
-    "slot": 486038871,
-    "tps": 2169.2,
-    "true_tps": 2169.2,
+    "slot": 486156892,
+    "tps": 1887.5,
+    "true_tps": 1887.5,
+    "slot_time_ms": 218.2
+   },
+   {
+    "slot": 486156617,
+    "tps": 1856.9,
+    "true_tps": 1856.9,
+    "slot_time_ms": 215.8
+   },
+   {
+    "slot": 486156339,
+    "tps": 2011.7,
+    "true_tps": 2011.7,
+    "slot_time_ms": 218.2
+   },
+   {
+    "slot": 486156064,
+    "tps": 1737.1,
+    "true_tps": 1737.1,
+    "slot_time_ms": 209.8
+   },
+   {
+    "slot": 486155778,
+    "tps": 1631.9,
+    "true_tps": 1631.9,
+    "slot_time_ms": 214.3
+   },
+   {
+    "slot": 486155498,
+    "tps": 1545.4,
+    "true_tps": 1545.4,
+    "slot_time_ms": 214.3
+   },
+   {
+    "slot": 486155218,
+    "tps": 1647.3,
+    "true_tps": 1647.3,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486154941,
+    "tps": 1737.7,
+    "true_tps": 1737.7,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486154664,
+    "tps": 1779.5,
+    "true_tps": 1779.5,
+    "slot_time_ms": 215.8
+   },
+   {
+    "slot": 486154386,
+    "tps": 1548.0,
+    "true_tps": 1548.0,
+    "slot_time_ms": 215.1
+   },
+   {
+    "slot": 486154107,
+    "tps": 1588.8,
+    "true_tps": 1588.8,
     "slot_time_ms": 217.4
    },
    {
-    "slot": 486038595,
-    "tps": 2371.7,
-    "true_tps": 2371.7,
+    "slot": 486153831,
+    "tps": 1691.4,
+    "true_tps": 1691.4,
     "slot_time_ms": 215.8
    },
    {
-    "slot": 486038317,
-    "tps": 2341.2,
-    "true_tps": 2341.2,
+    "slot": 486153553,
+    "tps": 1615.9,
+    "true_tps": 1615.9,
+    "slot_time_ms": 212.8
+   },
+   {
+    "slot": 486153271,
+    "tps": 1639.4,
+    "true_tps": 1639.4,
+    "slot_time_ms": 218.2
+   },
+   {
+    "slot": 486152996,
+    "tps": 2144.7,
+    "true_tps": 2144.7,
+    "slot_time_ms": 216.6
+   },
+   {
+    "slot": 486152719,
+    "tps": 1467.3,
+    "true_tps": 1467.3,
+    "slot_time_ms": 219.0
+   },
+   {
+    "slot": 486152445,
+    "tps": 1567.2,
+    "true_tps": 1567.2,
+    "slot_time_ms": 217.4
+   },
+   {
+    "slot": 486152169,
+    "tps": 1630.0,
+    "true_tps": 1630.0,
+    "slot_time_ms": 222.2
+   },
+   {
+    "slot": 486151899,
+    "tps": 1631.6,
+    "true_tps": 1631.6,
+    "slot_time_ms": 213.5
+   },
+   {
+    "slot": 486151618,
+    "tps": 1436.1,
+    "true_tps": 1436.1,
+    "slot_time_ms": 214.3
+   },
+   {
+    "slot": 486151338,
+    "tps": 1571.6,
+    "true_tps": 1571.6,
     "slot_time_ms": 215.1
    },
    {
-    "slot": 486038038,
-    "tps": 2178.7,
-    "true_tps": 2178.7,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486037763,
-    "tps": 2180.1,
-    "true_tps": 2180.1,
-    "slot_time_ms": 214.3
-   },
-   {
-    "slot": 486037483,
-    "tps": 2766.3,
-    "true_tps": 2766.3,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486037208,
-    "tps": 2405.5,
-    "true_tps": 2405.5,
-    "slot_time_ms": 214.3
-   },
-   {
-    "slot": 486036928,
-    "tps": 2184.2,
-    "true_tps": 2184.2,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486036654,
-    "tps": 2418.4,
-    "true_tps": 2418.4,
-    "slot_time_ms": 215.1
-   },
-   {
-    "slot": 486036375,
-    "tps": 2058.5,
-    "true_tps": 2058.5,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486036101,
-    "tps": 2263.1,
-    "true_tps": 2263.1,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486035827,
-    "tps": 2455.3,
-    "true_tps": 2455.3,
-    "slot_time_ms": 219.8
-   },
-   {
-    "slot": 486035554,
-    "tps": 1903.6,
-    "true_tps": 1903.6,
-    "slot_time_ms": 218.2
-   },
-   {
-    "slot": 486035279,
-    "tps": 1855.9,
-    "true_tps": 1855.9,
-    "slot_time_ms": 215.8
-   },
-   {
-    "slot": 486035001,
-    "tps": 1891.6,
-    "true_tps": 1891.6,
-    "slot_time_ms": 219.0
-   },
-   {
-    "slot": 486034727,
-    "tps": 1556.1,
-    "true_tps": 1556.1,
-    "slot_time_ms": 214.3
+    "slot": 486151059,
+    "tps": 1541.6,
+    "true_tps": 1541.6,
+    "slot_time_ms": 213.5
    }
   ],
-  "tps": 1737.7,
-  "true_tps": 1737.7,
-  "slot_time_ms": 216.2,
+  "tps": 1709.4,
+  "true_tps": 1709.4,
+  "slot_time_ms": 213.9,
   "epoch": {
    "epoch": 1125,
-   "slot_index": 51236,
+   "slot_index": 167574,
    "slots_in_epoch": 432000,
-   "pct": 11.86,
-   "eta_hours": 22.9
+   "pct": 38.79,
+   "eta_hours": 15.7
   },
   "supply": {
-   "total_sol": 639917957,
-   "circulating_sol": 596637150,
-   "non_circulating_sol": 43280806
+   "total_sol": 639917846,
+   "circulating_sol": 596637039,
+   "non_circulating_sol": 43280807
   },
   "median_prioritization_fee": 0,
   "p90_prioritization_fee": 0,
-  "max_prioritization_fee": 29261,
-  "prio_fee_nonzero_pct": 0.7,
+  "max_prioritization_fee": 419572,
+  "prio_fee_nonzero_pct": 1.3,
   "prio_fee_slots": 150,
   "inflation_total_pct": 3.496,
   "inflation_validator_pct": 3.496,
   "inflation_terminal_pct": 1.5,
-  "blocks_per_day_measured": 337515
+  "blocks_per_day_measured": 337586
  },
  "validators": {
   "active": 637,
@@ -1165,361 +1165,361 @@
  },
  "market": {
   "source": "coingecko",
-  "price_usd": 60.57,
-  "change_24h_pct": -1.23294,
-  "market_cap_usd": 36136471047,
+  "price_usd": 59.79,
+  "change_24h_pct": -4.31742,
+  "market_cap_usd": 35671726197,
   "market_cap_rank": 7,
-  "volume_24h_usd": 1887852356,
-  "high_24h": 62.61,
-  "low_24h": 60.54,
+  "volume_24h_usd": 1725895657,
+  "high_24h": 62.42,
+  "low_24h": 59.56,
   "ath_usd": 293.31,
-  "ath_change_pct": -79.35066,
-  "circulating_supply": 596637155.2805761,
+  "ath_change_pct": -79.61623,
+  "circulating_supply": 596637043.6000935,
   "price_history_7d": [
    [
-    1797652800,
-    59.81
+    1797678000,
+    59.97
    ],
    [
-    1797660000,
-    60.16
+    1797685200,
+    60.21
    ],
    [
-    1797667200,
-    60.15
-   ],
-   [
-    1797674400,
-    60.2
-   ],
-   [
-    1797681600,
-    60.45
-   ],
-   [
-    1797688800,
-    60.26
-   ],
-   [
-    1797696000,
-    60.27
-   ],
-   [
-    1797703200,
-    59.54
-   ],
-   [
-    1797710400,
-    59.83
-   ],
-   [
-    1797717600,
-    60.37
-   ],
-   [
-    1797724800,
-    60.26
-   ],
-   [
-    1797732000,
-    60.01
-   ],
-   [
-    1797739200,
-    59.41
-   ],
-   [
-    1797746400,
-    59.3
-   ],
-   [
-    1797753600,
-    59.67
-   ],
-   [
-    1797760800,
-    59.62
-   ],
-   [
-    1797768000,
-    59.85
-   ],
-   [
-    1797775200,
-    61.28
-   ],
-   [
-    1797782400,
-    59.96
-   ],
-   [
-    1797789600,
-    60.11
-   ],
-   [
-    1797796800,
-    60.28
-   ],
-   [
-    1797804000,
-    59.49
-   ],
-   [
-    1797811200,
-    59.47
-   ],
-   [
-    1797818400,
-    59.03
-   ],
-   [
-    1797825600,
-    58.95
-   ],
-   [
-    1797832800,
-    59.2
-   ],
-   [
-    1797840000,
-    59.13
-   ],
-   [
-    1797847200,
-    58.06
-   ],
-   [
-    1797854400,
-    57.88
-   ],
-   [
-    1797861600,
-    57.75
-   ],
-   [
-    1797868800,
-    57.72
-   ],
-   [
-    1797876000,
-    57.2
-   ],
-   [
-    1797883200,
-    57.17
-   ],
-   [
-    1797890400,
-    57.54
-   ],
-   [
-    1797897600,
-    57.98
-   ],
-   [
-    1797904800,
-    57.57
-   ],
-   [
-    1797912000,
-    58.1
-   ],
-   [
-    1797919200,
-    56.72
-   ],
-   [
-    1797926400,
-    56.96
-   ],
-   [
-    1797933600,
-    57.28
-   ],
-   [
-    1797940800,
-    57.35
-   ],
-   [
-    1797948000,
-    57.13
-   ],
-   [
-    1797955200,
-    57.62
-   ],
-   [
-    1797962400,
-    56.95
-   ],
-   [
-    1797969600,
-    57.92
-   ],
-   [
-    1797976800,
-    61.17
-   ],
-   [
-    1797984000,
-    60.37
-   ],
-   [
-    1797991200,
-    58.86
-   ],
-   [
-    1797998400,
-    58.32
-   ],
-   [
-    1798005600,
-    58.33
-   ],
-   [
-    1798012800,
-    59.14
-   ],
-   [
-    1798020000,
-    58.96
-   ],
-   [
-    1798027200,
-    59.02
-   ],
-   [
-    1798034400,
-    58.55
-   ],
-   [
-    1798041600,
-    58.42
-   ],
-   [
-    1798048800,
-    59.01
-   ],
-   [
-    1798056000,
-    59.34
-   ],
-   [
-    1798063200,
-    58.8
-   ],
-   [
-    1798070400,
-    59.15
-   ],
-   [
-    1798077600,
-    59.04
-   ],
-   [
-    1798084800,
-    59.03
-   ],
-   [
-    1798092000,
-    59.57
-   ],
-   [
-    1798099200,
-    59.72
-   ],
-   [
-    1798106400,
-    60.4
-   ],
-   [
-    1798113600,
+    1797692400,
     60.43
    ],
    [
-    1798120800,
-    60.44
+    1797699600,
+    60.17
    ],
    [
-    1798128000,
-    61.37
+    1797706800,
+    59.7
    ],
    [
-    1798135200,
-    61.06
+    1797714000,
+    59.84
    ],
    [
-    1798142400,
-    59.77
+    1797721200,
+    60.17
    ],
    [
-    1798149600,
-    60.34
+    1797728400,
+    60.15
    ],
    [
-    1798156800,
-    61.21
+    1797735600,
+    59.5
    ],
    [
-    1798164000,
-    61.44
+    1797742800,
+    59.25
    ],
    [
-    1798171200,
-    61.46
+    1797750000,
+    59.47
    ],
    [
-    1798178400,
-    61.71
+    1797757200,
+    59.73
    ],
    [
-    1798185600,
-    61.88
+    1797764400,
+    59.6
    ],
    [
-    1798192800,
-    62.03
+    1797771600,
+    59.99
    ],
    [
-    1798200000,
-    62.35
+    1797778800,
+    59.93
    ],
    [
-    1798207200,
-    61.61
+    1797786000,
+    60.04
    ],
    [
-    1798214400,
-    60.95
+    1797793200,
+    60.42
    ],
    [
-    1798221600,
-    60.84
+    1797800400,
+    60.01
    ],
    [
-    1798228800,
-    60.98
+    1797807600,
+    58.66
    ],
    [
-    1798236000,
-    61.21
+    1797814800,
+    58.76
    ],
    [
-    1798243200,
+    1797822000,
+    58.75
+   ],
+   [
+    1797829200,
+    59.21
+   ],
+   [
+    1797836400,
+    59.18
+   ],
+   [
+    1797843600,
+    57.95
+   ],
+   [
+    1797850800,
+    57.81
+   ],
+   [
+    1797858000,
+    57.58
+   ],
+   [
+    1797865200,
+    57.69
+   ],
+   [
+    1797872400,
+    57.6
+   ],
+   [
+    1797879600,
+    57.2
+   ],
+   [
+    1797886800,
+    56.97
+   ],
+   [
+    1797894000,
+    57.95
+   ],
+   [
+    1797901200,
+    57.78
+   ],
+   [
+    1797908400,
+    57.86
+   ],
+   [
+    1797915600,
+    57.79
+   ],
+   [
+    1797922800,
+    56.68
+   ],
+   [
+    1797930000,
+    57.49
+   ],
+   [
+    1797937200,
+    57.75
+   ],
+   [
+    1797944400,
+    57.26
+   ],
+   [
+    1797951600,
+    57.58
+   ],
+   [
+    1797958800,
+    57.4
+   ],
+   [
+    1797966000,
+    57.41
+   ],
+   [
+    1797973200,
+    59.74
+   ],
+   [
+    1797980400,
+    61.72
+   ],
+   [
+    1797987600,
+    59.36
+   ],
+   [
+    1797994800,
+    58.88
+   ],
+   [
+    1798002000,
+    58.6
+   ],
+   [
+    1798009200,
+    58.51
+   ],
+   [
+    1798016400,
+    59.0
+   ],
+   [
+    1798023600,
+    58.85
+   ],
+   [
+    1798030800,
+    59.06
+   ],
+   [
+    1798038000,
+    58.43
+   ],
+   [
+    1798045200,
+    58.55
+   ],
+   [
+    1798052400,
+    59.52
+   ],
+   [
+    1798059600,
+    59.2
+   ],
+   [
+    1798066800,
+    58.82
+   ],
+   [
+    1798074000,
+    58.84
+   ],
+   [
+    1798081200,
+    59.06
+   ],
+   [
+    1798088400,
+    59.06
+   ],
+   [
+    1798095600,
+    59.47
+   ],
+   [
+    1798102800,
+    60.16
+   ],
+   [
+    1798110000,
+    60.3
+   ],
+   [
+    1798117200,
+    60.6
+   ],
+   [
+    1798124400,
+    61.04
+   ],
+   [
+    1798131600,
+    61.48
+   ],
+   [
+    1798138800,
+    60.1
+   ],
+   [
+    1798146000,
+    60.24
+   ],
+   [
+    1798153200,
+    60.92
+   ],
+   [
+    1798160400,
+    61.25
+   ],
+   [
+    1798167600,
     61.34
    ],
    [
-    1798250400,
+    1798174800,
     61.31
    ],
    [
-    1798256560,
-    60.58
+    1798182000,
+    61.67
+   ],
+   [
+    1798189200,
+    62.02
+   ],
+   [
+    1798196400,
+    62.36
+   ],
+   [
+    1798203600,
+    62.24
+   ],
+   [
+    1798210800,
+    61.09
+   ],
+   [
+    1798218000,
+    61.03
+   ],
+   [
+    1798225200,
+    61.03
+   ],
+   [
+    1798232400,
+    60.86
+   ],
+   [
+    1798239600,
+    61.33
+   ],
+   [
+    1798246800,
+    61.21
+   ],
+   [
+    1798254000,
+    60.55
+   ],
+   [
+    1798261200,
+    59.84
+   ],
+   [
+    1798268400,
+    59.81
+   ],
+   [
+    1798275600,
+    60.02
+   ],
+   [
+    1798281680,
+    59.77
    ]
   ]
  },
  "defi": {
-  "tvl_usd": 4130906224.0,
+  "tvl_usd": 4087481995.0,
   "tvl_history": [
    [
     1766793600,
@@ -2975,14 +2975,14 @@
    ],
    [
     1798156800,
-    4098806090
+    4095781832
    ],
    [
     1798243200,
-    4103705784
+    4060281556
    ]
   ],
-  "stablecoins_usd": 12412766660.0,
+  "stablecoins_usd": 12460990065.0,
   "dex_volume_24h_usd": 1385693794.0,
   "dex_volume_7d_usd": 7598606952.0,
   "dex_change_1d_pct": -2.08,
@@ -3350,35 +3350,35 @@
     "volume_24h_usd": 229470383
    },
    {
-    "name": "Manifest Trade",
-    "volume_24h_usd": 149346801
-   },
-   {
     "name": "Orca DEX",
-    "volume_24h_usd": 132278056
+    "volume_24h_usd": 135706729
    },
    {
     "name": "BisonFi",
     "volume_24h_usd": 127716566
    },
    {
-    "name": "Raydium AMM",
-    "volume_24h_usd": 113812724
+    "name": "Manifest Trade",
+    "volume_24h_usd": 125501766
    },
    {
     "name": "Meteora DLMM",
     "volume_24h_usd": 112941142
    },
    {
-    "name": "Deriverse",
-    "volume_24h_usd": 89412548
+    "name": "Raydium AMM",
+    "volume_24h_usd": 111852501
    },
    {
     "name": "pump.fun",
     "volume_24h_usd": 83901892
+   },
+   {
+    "name": "Deriverse",
+    "volume_24h_usd": 78945982
    }
   ],
-  "app_fees_24h_usd": 4476549.0,
+  "app_fees_24h_usd": 4445794.0,
   "top_fee_apps": [
    {
     "name": "PumpSwap",
@@ -3390,11 +3390,11 @@
    },
    {
     "name": "Collector Crypt",
-    "fees_24h_usd": 314495
+    "fees_24h_usd": 257720
    },
    {
     "name": "Axiom",
-    "fees_24h_usd": 230476
+    "fees_24h_usd": 202629
    },
    {
     "name": "Jupiter Perpetual Exchange",
@@ -3402,11 +3402,11 @@
    },
    {
     "name": "Orca DEX",
-    "fees_24h_usd": 112994
+    "fees_24h_usd": 113843
    },
    {
     "name": "Phantom Wallet",
-    "fees_24h_usd": 99873
+    "fees_24h_usd": 99623
    },
    {
     "name": "Huma",
@@ -3414,9 +3414,9 @@
    }
   ],
   "chain_fees_24h_usd": 238340,
-  "jito_tips_24h_usd": 59033,
-  "rev_24h_usd": 297373,
-  "fees_24h_usd": 4476549.0,
+  "jito_tips_24h_usd": 63414,
+  "rev_24h_usd": 301754,
+  "fees_24h_usd": 4445794.0,
   "rev_history": [
    [
     1790553600,
@@ -3775,50 +3775,50 @@
    {
     "symbol": "USDC",
     "name": "USD Coin",
-    "on_solana_usd": 5998655949.0,
-    "change_7d_pct": -2.76
+    "on_solana_usd": 6045356330.0,
+    "change_7d_pct": -1.98
    },
    {
     "symbol": "USDT",
     "name": "Tether",
-    "on_solana_usd": 1837308538.0,
+    "on_solana_usd": 1836867297.0,
     "change_7d_pct": -6.12
    },
    {
     "symbol": "USDGO",
     "name": "USDGO",
-    "on_solana_usd": 1244166781.0,
+    "on_solana_usd": 1244357858.0,
     "change_7d_pct": 2.47
    },
    {
     "symbol": "PYUSD",
     "name": "PayPal USD",
-    "on_solana_usd": 704171169.0,
-    "change_7d_pct": 0.46
+    "on_solana_usd": 702792403.0,
+    "change_7d_pct": 0.27
    },
    {
     "symbol": "SOFID",
     "name": "SoFiUSD",
-    "on_solana_usd": 644505452.0,
+    "on_solana_usd": 644209944.0,
     "change_7d_pct": 5.44
    },
    {
     "symbol": "USD1",
     "name": "World Liberty Financial USD",
-    "on_solana_usd": 483717831.0,
+    "on_solana_usd": 483466496.0,
     "change_7d_pct": 0.04
    },
    {
     "symbol": "USDG",
     "name": "Global Dollar",
-    "on_solana_usd": 331386968.0,
-    "change_7d_pct": 8.34
+    "on_solana_usd": 331364235.0,
+    "change_7d_pct": 8.35
    },
    {
     "symbol": "USDe",
     "name": "Ethena USDe",
-    "on_solana_usd": 268161039.0,
-    "change_7d_pct": 0.04
+    "on_solana_usd": 267932349.0,
+    "change_7d_pct": 0.0
    }
   ]
  },
@@ -4168,107 +4168,106 @@
   "sample_span_slots": 189000
  },
  "tokenized": {
-  "xstocks_volume_24h_usd": 9212714.0,
-  "xstocks_holders": 1024003,
-  "rwa_tvl_usd": 323420603.0,
+  "xstocks_volume_24h_usd": 7193621.0,
+  "xstocks_holders": 1025351,
+  "rwa_tvl_usd": 323559649.0,
   "rwa_top": [
    {
     "name": "Huma",
-    "usd": 286653260.0
+    "usd": 286809126.0
    },
    {
     "name": "Ethena USDtb",
-    "usd": 30285236.0
+    "usd": 30288034.0
    },
    {
     "name": "Exceed Finance exUSDC",
-    "usd": 2458682.0
+    "usd": 2458868.0
    },
    {
     "name": "Mansory",
-    "usd": 2279159.0
+    "usd": 2259520.0
    },
    {
     "name": "Byzanlink RWA Markets",
-    "usd": 964818.0
+    "usd": 964809.0
    },
    {
     "name": "Solayer USD",
-    "usd": 623699.0
+    "usd": 623690.0
    },
    {
     "name": "International Stable Currency",
-    "usd": 73637.0
+    "usd": 73491.0
    },
    {
     "name": "Credible Finance",
-    "usd": 70845.0
+    "usd": 70844.0
    }
   ]
  },
  "onchain": {
-  "slot_secs_used": 0.2162,
+  "slot_secs_used": 0.2139,
   "programs": [
    {
     "name": "SPL Token",
     "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
     "sampled": 1000,
-    "failure_rate_pct": 51.6,
-    "window_slots": 2,
-    "window_secs": 0.4,
-    "tx_per_min": 108372,
-    "counted": 781,
-    "low_precision": true
+    "failure_rate_pct": 38.0,
+    "window_slots": 5,
+    "window_secs": 1.1,
+    "tx_per_min": 54081,
+    "counted": 964
    },
    {
     "name": "Pump.fun",
     "address": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
     "sampled": 1000,
-    "failure_rate_pct": 30.6,
-    "window_slots": 11,
-    "window_secs": 2.4,
-    "tx_per_min": 24422,
-    "counted": 968
-   },
-   {
-    "name": "Orca Whirlpools",
-    "address": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
-    "sampled": 1000,
-    "failure_rate_pct": 44.5,
-    "window_slots": 155,
-    "window_secs": 33.5,
-    "tx_per_min": 1789,
-    "counted": 999
+    "failure_rate_pct": 57.7,
+    "window_slots": 9,
+    "window_secs": 1.9,
+    "tx_per_min": 26866,
+    "counted": 862
    },
    {
     "name": "Jupiter v6",
     "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
     "sampled": 1000,
-    "failure_rate_pct": 43.9,
-    "window_slots": 156,
-    "window_secs": 33.7,
-    "tx_per_min": 1777,
-    "counted": 999
+    "failure_rate_pct": 60.9,
+    "window_slots": 114,
+    "window_secs": 24.4,
+    "tx_per_min": 2436,
+    "counted": 990
+   },
+   {
+    "name": "Orca Whirlpools",
+    "address": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+    "sampled": 1000,
+    "failure_rate_pct": 34.9,
+    "window_slots": 202,
+    "window_secs": 43.2,
+    "tx_per_min": 1354,
+    "counted": 975
    },
    {
     "name": "Raydium AMM v4",
     "address": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
     "sampled": 1000,
-    "failure_rate_pct": 16.9,
-    "window_slots": 222,
-    "window_secs": 48.0,
-    "tx_per_min": 1241,
-    "counted": 993
+    "failure_rate_pct": 11.0,
+    "window_slots": 417,
+    "window_secs": 89.2,
+    "tx_per_min": 671,
+    "counted": 997
    }
   ],
-  "median_program_failure_rate_pct": 43.9,
+  "median_program_failure_rate_pct": 38.0,
   "failure_rate_span_pct": [
-   16.9,
-   51.6
+   11.0,
+   60.9
   ],
-  "reference_slot": 486051619,
-  "chain_time": 1798256705,
-  "drift_secs": 1.3,
+  "reference_slot": 486167935,
+  "chain_time": 1798281832,
+  "drift_secs": 1.1,
   "vote_accounts": [
    {
     "vote": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -4288,7 +4287,7 @@
    {
     "vote": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
     "stake_sol": 10434028,
-    "balance_sol": 161.0429
+    "balance_sol": 10.0
    },
    {
     "vote": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
@@ -4303,15 +4302,15 @@
    {
     "vote": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
     "stake_sol": 8942295,
-    "balance_sol": 1438.0446
+    "balance_sol": 1466.0814
    },
    {
     "vote": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
     "stake_sol": 8147841,
-    "balance_sol": 29.7331
+    "balance_sol": 25.0
    }
   ],
-  "unwithdrawn_sol_top8": 1970.5294
+  "unwithdrawn_sol_top8": 1842.7902
  },
  "flows": {
   "accounts": [
@@ -4319,7 +4318,7 @@
     "label": "Binance",
     "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "balance_sol": 9000003.44,
-    "balance_usd": 545130209,
+    "balance_usd": 538110206,
     "recent_txs": 100,
     "window_hours": 557.16,
     "tx_per_hour": 0.2,
@@ -4328,51 +4327,51 @@
    {
     "label": "Coinbase (2)",
     "address": "GJRs4FwHtemZ5ZE9x3FNvJ8TMwitKTh21yxdRPqn7npE",
-    "balance_sol": 115764.26,
-    "balance_usd": 7011841,
+    "balance_sol": 107262.98,
+    "balance_usd": 6413254,
     "recent_txs": 100,
-    "window_hours": 0.46,
-    "tx_per_hour": 218.8,
+    "window_hours": 0.8,
+    "tx_per_hour": 125.4,
     "failed_txs": 0
    },
    {
     "label": "Kraken",
     "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
-    "balance_sol": 57945.27,
-    "balance_usd": 3509745,
+    "balance_sol": 57559.53,
+    "balance_usd": 3441484,
     "recent_txs": 100,
-    "window_hours": 2.25,
-    "tx_per_hour": 44.4,
+    "window_hours": 1.44,
+    "tx_per_hour": 69.6,
     "failed_txs": 0
    },
    {
     "label": "Bybit",
     "address": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
-    "balance_sol": 54301.99,
-    "balance_usd": 3289071,
+    "balance_sol": 42503.6,
+    "balance_usd": 2541290,
     "recent_txs": 100,
-    "window_hours": 2.03,
-    "tx_per_hour": 49.2,
+    "window_hours": 2.67,
+    "tx_per_hour": 37.5,
     "failed_txs": 0
    },
    {
     "label": "Coinbase",
     "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
-    "balance_sol": 36041.46,
-    "balance_usd": 2183031,
+    "balance_sol": 32512.22,
+    "balance_usd": 1943906,
     "recent_txs": 100,
-    "window_hours": 0.43,
-    "tx_per_hour": 230.5,
+    "window_hours": 0.83,
+    "tx_per_hour": 120.0,
     "failed_txs": 0
    },
    {
     "label": "Bitget",
     "address": "A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR",
-    "balance_sol": 17590.16,
-    "balance_usd": 1065436,
+    "balance_sol": 16355.16,
+    "balance_usd": 977875,
     "recent_txs": 100,
-    "window_hours": 0.7,
-    "tx_per_hour": 142.9,
+    "window_hours": 0.8,
+    "tx_per_hour": 125.0,
     "failed_txs": 0
    }
   ],
@@ -4386,17 +4385,17 @@
    {
     "label": "Gate.io",
     "address": "u6PJ8DtQuPFnfmwHbGFULQ4u4EgjDiyYKjVEsynXq2w",
-    "balance_sol": 0.6673
+    "balance_sol": 0.6674
    }
   ],
-  "total_sol": 9281646.58,
-  "total_usd": 562189333,
-  "change_24h_sol": -114413.34,
-  "change_24h_pct": -1.218,
-  "observed_hours_24h": 21.1,
-  "change_7d_sol": 30545.21,
-  "change_7d_pct": 0.33,
-  "observed_hours_7d": 162.9
+  "total_sol": 9256196.93,
+  "total_usd": 553428014,
+  "change_24h_sol": -53584.71,
+  "change_24h_pct": -0.576,
+  "observed_hours_24h": 20.3,
+  "change_7d_sol": 8373.65,
+  "change_7d_pct": 0.091,
+  "observed_hours_7d": 163.9
  },
  "crosscheck": {
   "checks": [
@@ -4404,11 +4403,11 @@
     "check": "sol_price",
     "label": "SOL price",
     "a_source": "coingecko",
-    "a_value": 60.57,
+    "a_value": 59.79,
     "b_source": "Jupiter (on-chain DEX)",
-    "b_value": 60.54,
+    "b_value": 59.77,
     "unit": "USD",
-    "gap_pct": 0.05,
+    "gap_pct": 0.03,
     "tolerance_pct": 2.0,
     "agrees": true,
     "alerting": true
@@ -4417,9 +4416,9 @@
     "check": "circulating_supply",
     "label": "Circulating supply",
     "a_source": "getSupply (RPC)",
-    "a_value": 596637150,
+    "a_value": 596637039,
     "b_source": "CoinGecko",
-    "b_value": 596637155,
+    "b_value": 596637044,
     "unit": "SOL",
     "gap_pct": -0.0,
     "tolerance_pct": 2.0,
@@ -4457,7 +4456,7 @@
     "a_label": "DEX volume",
     "b_label": "App fees",
     "rho": 0.303,
-    "n": 1216,
+    "n": 1217,
     "p": 0.0,
     "significant": true
    },
@@ -4466,8 +4465,8 @@
     "b": "tvl",
     "a_label": "SOL price",
     "b_label": "DeFi TVL",
-    "rho": 0.298,
-    "n": 1257,
+    "rho": 0.299,
+    "n": 1258,
     "p": 0.0,
     "significant": true
    },
@@ -4477,7 +4476,7 @@
     "a_label": "Non-vote TPS",
     "b_label": "AMM write-lock congestion",
     "rho": 0.24,
-    "n": 1184,
+    "n": 1185,
     "p": 0.0,
     "significant": true
    },
@@ -4487,7 +4486,7 @@
     "a_label": "Total TPS",
     "b_label": "AMM write-lock congestion",
     "rho": 0.236,
-    "n": 1184,
+    "n": 1185,
     "p": 0.0,
     "significant": true
    },
@@ -4497,7 +4496,7 @@
     "a_label": "Non-vote TPS",
     "b_label": "Slot time",
     "rho": 0.211,
-    "n": 1225,
+    "n": 1226,
     "p": 0.0,
     "significant": true
    },
@@ -4507,7 +4506,7 @@
     "a_label": "Non-vote TPS",
     "b_label": "Program failure rate",
     "rho": 0.209,
-    "n": 1206,
+    "n": 1207,
     "p": 0.0,
     "significant": true
    },
@@ -4517,7 +4516,7 @@
     "a_label": "Total TPS",
     "b_label": "Program failure rate",
     "rho": 0.208,
-    "n": 1206,
+    "n": 1207,
     "p": 0.0,
     "significant": true
    },
@@ -4527,7 +4526,7 @@
     "a_label": "Total TPS",
     "b_label": "Slot time",
     "rho": 0.183,
-    "n": 1225,
+    "n": 1226,
     "p": 0.0,
     "significant": true
    },
@@ -4537,7 +4536,7 @@
     "a_label": "Slot time",
     "b_label": "AMM write-lock congestion",
     "rho": 0.139,
-    "n": 1184,
+    "n": 1185,
     "p": 0.0,
     "significant": true
    },
@@ -4547,7 +4546,7 @@
     "a_label": "DEX volume",
     "b_label": "REV",
     "rho": 0.137,
-    "n": 1257,
+    "n": 1258,
     "p": 0.0,
     "significant": true
    },
@@ -4557,11 +4556,11 @@
     "a_label": "AMM write-lock congestion",
     "b_label": "Program failure rate",
     "rho": 0.131,
-    "n": 1184,
+    "n": 1185,
     "p": 1e-05,
     "significant": true
    }
   ],
-  "sample_size": 1257
+  "sample_size": 1258
  }
 }
