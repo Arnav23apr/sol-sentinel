@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-*Generated 2026-12-26 10:42 UTC by [sol-sentinel](https://github.com/Arnav23apr/sol-sentinel) - auto-updating, keyless, Python-stdlib-only.*
+*Generated 2026-12-26 16:42 UTC by [sol-sentinel](https://github.com/Arnav23apr/sol-sentinel) - auto-updating, keyless, Python-stdlib-only.*
 
 ## Alerts
 
@@ -11,16 +11,16 @@
 | Metric | Value |
 |---|---|
 | RPC health | ok |
-| TPS (total, 10-min median) | 1.7K |
-| TPS (non-vote) | 1.7K |
-| Slot time | 213.9 ms |
+| TPS (total, 10-min median) | 2.4K |
+| TPS (non-vote) | 2.4K |
+| Slot time | 216.6 ms |
 | Slot | 486M |
 | Block height | 464M |
-| Epoch | 1125 (38.79% complete, ~15.7h remaining) |
+| Epoch | 1125 (61.94% complete, ~9.9h remaining) |
 | Lifetime transactions | 572.9B |
 | Circulating supply | 596.6M SOL |
 | Inflation (annual) | 3.50% |
-| AMM write-lock congestion (150-slot window) | 1.30% of slots needed a priority fee (max 419.6K µlam/CU) |
+| AMM write-lock congestion (150-slot window) | 4.70% of slots needed a priority fee (max 171.2K µlam/CU) |
 | Node version (RPC) | 4.5.1 |
 
 ## Validators & decentralization
@@ -34,7 +34,7 @@
 | Nakamoto coefficient | 18 |
 | Top-5 / Top-10 / Top-20 stake share | 15.60% / 25.13% / 36.11% |
 | Commission (stake-weighted, delegatable validators) | 3.89% |
-| Stake on private (100% commission) validators | 23.62% |
+| Stake on private (100% commission) validators | 23.63% |
 
 ### Top validators by stake
 
@@ -55,10 +55,10 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.79 (-4.32% 24h) |
-| Market cap | $35.67B (rank #7) |
-| 24h volume | $1.73B |
-| ATH | $293.31 (-79.62% from ATH) |
+| SOL price | $60.02 (-1.40% 24h) |
+| Market cap | $35.81B (rank #7) |
+| 24h volume | $1.40B |
+| ATH | $293.31 (-79.54% from ATH) |
 | Price source | coingecko |
 
 ## DeFi & economic indicators
@@ -67,37 +67,37 @@
 |---|---|
 | TVL | $4.09B |
 | Stablecoin supply | $12.46B |
-| DEX volume (24h) | $1.39B (-2.08% 1d) |
-| App fees (24h, all protocols) | $4.45M |
+| DEX volume (24h) | $1.25B (-11.98% 1d) |
+| App fees (24h, all protocols) | $4.58M |
 | Chain fees (24h) | $238.34K |
-| Jito MEV tips (24h) | $63.41K |
-| **REV - Real Economic Value (24h)** | **$301.75K** (chain fees + MEV tips) |
+| Jito MEV tips (24h) | $64.24K |
+| **REV - Real Economic Value (24h)** | **$302.58K** (chain fees + MEV tips) |
 
 ### Top stablecoins on Solana
 
 | Symbol | $ on Solana | 7d Δ |
 |---|---|---|
-| USDC | $6.05B | -1.98% |
+| USDC | $6.05B | -1.97% |
 | USDT | $1.84B | -6.12% |
 | USDGO | $1.24B | +2.47% |
-| PYUSD | $702.79M | +0.27% |
-| SOFID | $644.21M | +5.44% |
-| USD1 | $483.47M | +0.04% |
-| USDG | $331.36M | +8.35% |
-| USDe | $267.93M | 0.00% |
+| PYUSD | $702.61M | +0.25% |
+| SOFID | $644.55M | +5.44% |
+| USD1 | $483.58M | +0.04% |
+| USDG | $331.64M | +8.43% |
+| USDe | $268.09M | 0.00% |
 
 ### Top DEXs by 24h volume
 
 | DEX | 24h volume |
 |---|---|
 | PumpSwap | $229.47M |
-| Orca DEX | $135.71M |
-| BisonFi | $127.72M |
-| Manifest Trade | $125.50M |
-| Meteora DLMM | $112.94M |
-| Raydium AMM | $111.85M |
-| pump.fun | $83.90M |
-| Deriverse | $78.95M |
+| Orca DEX | $122.80M |
+| BisonFi | $107.91M |
+| Raydium AMM | $98.50M |
+| Manifest Trade | $76.43M |
+| pump.fun | $74.35M |
+| Deriverse | $67.15M |
+| Meteora DLMM | $66.88M |
 
 ### Top apps by 24h fees
 
@@ -105,12 +105,12 @@
 |---|---|
 | PumpSwap | $1.15M |
 | pump.fun | $908.72K |
-| Collector Crypt | $257.72K |
 | Axiom | $202.63K |
+| Collector Crypt | $177.43K |
 | Jupiter Perpetual Exchange | $176.10K |
+| Jupiter Lend | $150.73K |
 | Orca DEX | $113.84K |
 | Phantom Wallet | $99.62K |
-| Huma | $92.28K |
 
 ## Activity & tokenized assets
 
@@ -119,63 +119,63 @@
 | Activity index: unique fee payers per block (24h sampled avg) | - |
 | Unique payers across sampled blocks | - (0 blocks over 24h) |
 | xStocks tokenized-equity AUM | - |
-| xStocks 24h DEX volume | $7.19M |
+| xStocks 24h DEX volume | $5.88M |
 | xStocks holder positions | 1.0M (summed per ticker, so one wallet holding several is counted more than once) |
-| Total RWA TVL on Solana | $323.56M |
+| Total RWA TVL on Solana | $323.64M |
 
 ## Program activity and chain health
 
-Chain tip lag: **+1.1 s**, the age of the newest confirmed block's own timestamp against wall clock. It sits at a steady offset rather than accumulating; a rise means confirmations are falling behind.
+Chain tip lag: **+1.3 s**, the age of the newest confirmed block's own timestamp against wall clock. It sits at a steady offset rather than accumulating; a rise means confirmations are falling behind.
 
 Throughput and failure rate for major programs, from the last 1,000 signatures on each, timed by slot span. The failure rate is a direct read on user experience and is not published by volume-only dashboards.
 
 | Program | Transactions/min | Failed | Sample window |
 |---|---|---|---|
-| SPL Token | 54,081 | 38.00% | 1.1 s |
-| Pump.fun | 26,866 | 57.70% | 1.9 s |
-| Jupiter v6 | 2,436 | 60.90% | 24.4 s |
-| Orca Whirlpools | 1,354 | 34.90% | 43.2 s |
-| Raydium AMM v4 | 671 | 11.00% | 89.2 s |
+| SPL Token | 120,914 (approx.) | 56.10% | 0.4 s |
+| Pump.fun | 97,368 (approx.) | 61.10% | 0.4 s |
+| Orca Whirlpools | 2,537 | 28.40% | 23.4 s |
+| Jupiter v6 | 1,810 | 43.70% | 32.9 s |
+| Raydium AMM v4 | 1,505 | 20.50% | 39.6 s |
 
-Median failure rate across the sampled programs: **38.00%** (range 11.00% to 60.90%). A median over five programs, not a chain-wide rate, and it varies widely between them.
+Median failure rate across the sampled programs: **43.70%** (range 20.50% to 61.10%). A median over five programs, not a chain-wide rate, and it varies widely between them.
 
-Unwithdrawn inflation rewards sitting in the top 8 vote accounts: **1.84K SOL**.
+Unwithdrawn inflation rewards sitting in the top 8 vote accounts: **1.60K SOL**.
 
 ## Exchange and large-holder balances
 
-9.26M SOL ($553.43M) across 6 publicly-attributed accounts. Net **54K SOL (0.58%) moved off exchanges** over the last 20.3 h.
+9.25M SOL ($555.06M) across 6 publicly-attributed accounts. Net **49K SOL (0.52%) moved off exchanges** over the last 20.8 h.
 
 | Account | Balance (SOL) | Value | Activity | Failed |
 |---|---|---|---|---|
-| Binance | 9.00M | $538.11M | 0.2/h | 8 |
-| Coinbase (2) | 107.26K | $6.41M | 125.4/h | 0 |
-| Kraken | 57.56K | $3.44M | 69.6/h | 0 |
-| Bybit | 42.50K | $2.54M | 37.5/h | 0 |
-| Coinbase | 32.51K | $1.94M | 120/h | 0 |
-| Bitget | 16.36K | $977.88K | 125/h | 0 |
+| Binance | 9.00M | $540.18M | 0.2/h | 8 |
+| Coinbase (2) | 104.92K | $6.30M | 187.6/h | 0 |
+| Kraken | 56.29K | $3.38M | 95.5/h | 0 |
+| Bybit | 39.46K | $2.37M | 102.5/h | 0 |
+| Coinbase | 30.51K | $1.83M | 245.7/h | 0 |
+| Bitget | 16.77K | $1.01M | 129.4/h | 0 |
 
 *Balances are re-verified on the chain every run and an account is dropped if it no longer holds a meaningful amount, so a stale label cannot become a false claim. Attribution is best-effort from public sources: Sentinel verifies what an account holds, never who controls it.*
 
 ## What moves together
 
-Relationships between metrics, rather than each metric on its own. 14 of 117 tested pairs survive, over 1258 observations.
+Relationships between metrics, rather than each metric on its own. 14 of 117 tested pairs survive, over 1259 observations.
 
 *Method: Spearman rank correlation of period-over-period changes, with Benjamini-Hochberg false-discovery control at q=0.05 across all pairs tested. Changes are correlated rather than levels, because two series that both drift upward correlate near +1 whatever the real relationship. Rank correlation is used so a single outlier cannot manufacture a result.*
 
 | Relationship | rho | n | p |
 |---|---|---|---|
 | DeFi TVL moves with xStocks AUM | +0.311 | 753 | 0.0000 |
-| DEX volume moves with App fees | +0.303 | 1217 | 0.0000 |
-| SOL price moves with DeFi TVL | +0.299 | 1258 | 0.0000 |
-| Non-vote TPS moves with AMM write-lock congestion | +0.240 | 1185 | 0.0000 |
-| Total TPS moves with AMM write-lock congestion | +0.236 | 1185 | 0.0000 |
-| Non-vote TPS moves with Slot time | +0.211 | 1226 | 0.0000 |
-| Non-vote TPS moves with Program failure rate | +0.209 | 1207 | 0.0000 |
-| Total TPS moves with Program failure rate | +0.208 | 1207 | 0.0000 |
-| Total TPS moves with Slot time | +0.183 | 1226 | 0.0000 |
-| Slot time moves with AMM write-lock congestion | +0.139 | 1185 | 0.0000 |
-| DEX volume moves with REV | +0.137 | 1258 | 0.0000 |
-| AMM write-lock congestion moves with Program failure rate | +0.131 | 1185 | 0.0000 |
+| DEX volume moves with App fees | +0.300 | 1218 | 0.0000 |
+| SOL price moves with DeFi TVL | +0.299 | 1259 | 0.0000 |
+| Non-vote TPS moves with AMM write-lock congestion | +0.241 | 1186 | 0.0000 |
+| Total TPS moves with AMM write-lock congestion | +0.237 | 1186 | 0.0000 |
+| Non-vote TPS moves with Slot time | +0.212 | 1227 | 0.0000 |
+| Non-vote TPS moves with Program failure rate | +0.210 | 1208 | 0.0000 |
+| Total TPS moves with Program failure rate | +0.209 | 1208 | 0.0000 |
+| Total TPS moves with Slot time | +0.184 | 1227 | 0.0000 |
+| Slot time moves with AMM write-lock congestion | +0.139 | 1186 | 0.0000 |
+| DEX volume moves with REV | +0.136 | 1259 | 0.0000 |
+| AMM write-lock congestion moves with Program failure rate | +0.131 | 1186 | 0.0000 |
 
 ## Cross-source validation
 
@@ -183,7 +183,7 @@ Quantities that two independent sources can both see, compared against each othe
 
 | Quantity | Source A | Source B | Gap | Verdict |
 |---|---|---|---|---|
-| SOL price | coingecko: 59.79 USD | Jupiter (on-chain DEX): 59.77 USD | +0.03% | agree |
+| SOL price | coingecko: 60.02 USD | Jupiter (on-chain DEX): 60.08 USD | -0.10% | agree |
 | Circulating supply | getSupply (RPC): 596.64M SOL | CoinGecko: 596.64M SOL | -0.00% | agree |
 
 ## Protocol development
