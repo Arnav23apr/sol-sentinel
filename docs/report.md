@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-*Generated 2026-12-27 22:42 UTC by [sol-sentinel](https://github.com/Arnav23apr/sol-sentinel) - auto-updating, keyless, Python-stdlib-only.*
+*Generated 2026-12-28 02:29 UTC by [sol-sentinel](https://github.com/Arnav23apr/sol-sentinel) - auto-updating, keyless, Python-stdlib-only.*
 
 ## Alerts
 
@@ -13,14 +13,14 @@
 | RPC health | ok |
 | TPS (total, 10-min median) | 1.9K |
 | TPS (non-vote) | 1.9K |
-| Slot time | 215.8 ms |
+| Slot time | 216.2 ms |
 | Slot | 487M |
 | Block height | 465M |
-| Epoch | 1126 (77.58% complete, ~5.8h remaining) |
-| Lifetime transactions | 573.1B |
+| Epoch | 1126 (92.20% complete, ~2.0h remaining) |
+| Lifetime transactions | 573.2B |
 | Circulating supply | 596.7M SOL |
 | Inflation (annual) | 3.49% |
-| AMM write-lock congestion (150-slot window) | 4.00% of slots needed a priority fee (max 129.9K µlam/CU) |
+| AMM write-lock congestion (150-slot window) | 0.00% of slots needed a priority fee (max 0 µlam/CU) |
 | Node version (RPC) | 4.5.1 |
 
 ## Validators & decentralization
@@ -55,10 +55,10 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.94 (+0.24% 24h) |
-| Market cap | $35.76B (rank #7) |
-| 24h volume | $1.18B |
-| ATH | $293.31 (-79.56% from ATH) |
+| SOL price | $59.36 (-0.34% 24h) |
+| Market cap | $35.42B (rank #7) |
+| 24h volume | $1.36B |
+| ATH | $293.31 (-79.76% from ATH) |
 | Price source | coingecko |
 
 ## DeFi & economic indicators
@@ -119,46 +119,46 @@
 | Activity index: unique fee payers per block (24h sampled avg) | - |
 | Unique payers across sampled blocks | - (0 blocks over 24h) |
 | xStocks tokenized-equity AUM | - |
-| xStocks 24h DEX volume | $9.44M |
+| xStocks 24h DEX volume | $11.91M |
 | xStocks holder positions | 1.0M (summed per ticker, so one wallet holding several is counted more than once) |
-| Total RWA TVL on Solana | $323.49M |
+| Total RWA TVL on Solana | - |
 
 ## Program activity and chain health
 
-Chain tip lag: **+0.9 s**, the age of the newest confirmed block's own timestamp against wall clock. It sits at a steady offset rather than accumulating; a rise means confirmations are falling behind.
+Chain tip lag: **+1.3 s**, the age of the newest confirmed block's own timestamp against wall clock. It sits at a steady offset rather than accumulating; a rise means confirmations are falling behind.
 
 Throughput and failure rate for major programs, from the last 1,000 signatures on each, timed by slot span. The failure rate is a direct read on user experience and is not published by volume-only dashboards.
 
 | Program | Transactions/min | Failed | Sample window |
 |---|---|---|---|
-| SPL Token | 46,710 | 18.10% | 1.1 s |
-| Pump.fun | 29,657 | 34.90% | 1.9 s |
-| Jupiter v6 | 3,651 | 58.00% | 16.4 s |
-| Orca Whirlpools | 3,543 | 24.60% | 16.8 s |
-| Raydium AMM v4 | 787 | 9.00% | 76.2 s |
+| SPL Token | 84,736 | 48.00% | 0.6 s |
+| Pump.fun | 35,087 | 48.50% | 1.5 s |
+| Orca Whirlpools | 7,267 | 30.10% | 8.2 s |
+| Jupiter v6 | 2,966 | 50.50% | 20.1 s |
+| Raydium AMM v4 | 856 | 7.00% | 69.8 s |
 
-Median failure rate across the sampled programs: **24.60%** (range 9.00% to 58.00%). A median over five programs, not a chain-wide rate, and it varies widely between them.
+Median failure rate across the sampled programs: **48.00%** (range 7.00% to 50.50%). A median over five programs, not a chain-wide rate, and it varies widely between them.
 
-Unwithdrawn inflation rewards sitting in the top 8 vote accounts: **1.76K SOL**.
+Unwithdrawn inflation rewards sitting in the top 8 vote accounts: **1.79K SOL**.
 
 ## Exchange and large-holder balances
 
-9.25M SOL ($554.61M) across 6 publicly-attributed accounts. Net **18K SOL (0.20%) moved onto exchanges** over the last 22.5 h.
+9.25M SOL ($549.01M) across 6 publicly-attributed accounts. Net **18K SOL (0.20%) moved off exchanges** over the last 20.5 h.
 
 | Account | Balance (SOL) | Value | Activity | Failed |
 |---|---|---|---|---|
-| Binance | 9.00M | $539.46M | 0.2/h | 7 |
-| Coinbase (2) | 89.78K | $5.38M | 268.9/h | 0 |
-| Kraken | 55.93K | $3.35M | 89.6/h | 0 |
-| Coinbase | 54.77K | $3.28M | 261.1/h | 0 |
-| Bybit | 41.22K | $2.47M | 74.9/h | 0 |
-| Bitget | 10.98K | $658.14K | 111.5/h | 0 |
+| Binance | 9.00M | $534.24M | 0.2/h | 7 |
+| Coinbase (2) | 88.23K | $5.24M | 226.1/h | 0 |
+| Kraken | 55.54K | $3.30M | 46.3/h | 0 |
+| Coinbase | 53.55K | $3.18M | 211.3/h | 0 |
+| Bybit | 39.83K | $2.36M | 99.2/h | 0 |
+| Bitget | 11.66K | $692.21K | 105.8/h | 0 |
 
 *Balances are re-verified on the chain every run and an account is dropped if it no longer holds a meaningful amount, so a stale label cannot become a false claim. Attribution is best-effort from public sources: Sentinel verifies what an account holds, never who controls it.*
 
 ## What moves together
 
-Relationships between metrics, rather than each metric on its own. 14 of 117 tested pairs survive, over 1265 observations.
+Relationships between metrics, rather than each metric on its own. 14 of 117 tested pairs survive, over 1266 observations.
 
 *Method: Spearman rank correlation of period-over-period changes, with Benjamini-Hochberg false-discovery control at q=0.05 across all pairs tested. Changes are correlated rather than levels, because two series that both drift upward correlate near +1 whatever the real relationship. Rank correlation is used so a single outlier cannot manufacture a result.*
 
@@ -167,15 +167,15 @@ Relationships between metrics, rather than each metric on its own. 14 of 117 tes
 | DeFi TVL moves with xStocks AUM | +0.311 | 753 | 0.0000 |
 | SOL price moves with DeFi TVL | +0.301 | 1265 | 0.0000 |
 | DEX volume moves with App fees | +0.294 | 1224 | 0.0000 |
-| Non-vote TPS moves with AMM write-lock congestion | +0.242 | 1192 | 0.0000 |
-| Total TPS moves with AMM write-lock congestion | +0.238 | 1192 | 0.0000 |
-| Total TPS moves with Program failure rate | +0.212 | 1214 | 0.0000 |
-| Non-vote TPS moves with Slot time | +0.212 | 1233 | 0.0000 |
-| Non-vote TPS moves with Program failure rate | +0.212 | 1214 | 0.0000 |
-| Total TPS moves with Slot time | +0.185 | 1233 | 0.0000 |
-| Slot time moves with AMM write-lock congestion | +0.139 | 1192 | 0.0000 |
+| Non-vote TPS moves with AMM write-lock congestion | +0.241 | 1193 | 0.0000 |
+| Total TPS moves with AMM write-lock congestion | +0.237 | 1193 | 0.0000 |
+| Total TPS moves with Program failure rate | +0.212 | 1215 | 0.0000 |
+| Non-vote TPS moves with Slot time | +0.212 | 1234 | 0.0000 |
+| Non-vote TPS moves with Program failure rate | +0.212 | 1215 | 0.0000 |
+| Total TPS moves with Slot time | +0.185 | 1234 | 0.0000 |
+| Slot time moves with AMM write-lock congestion | +0.139 | 1193 | 0.0000 |
 | DEX volume moves with REV | +0.134 | 1265 | 0.0000 |
-| AMM write-lock congestion moves with Program failure rate | +0.132 | 1192 | 0.0000 |
+| AMM write-lock congestion moves with Program failure rate | +0.131 | 1193 | 0.0000 |
 
 ## Cross-source validation
 
@@ -183,7 +183,7 @@ Quantities that two independent sources can both see, compared against each othe
 
 | Quantity | Source A | Source B | Gap | Verdict |
 |---|---|---|---|---|
-| SOL price | coingecko: 59.94 USD | Jupiter (on-chain DEX): 59.93 USD | +0.02% | agree |
+| SOL price | coingecko: 59.36 USD | Jupiter (on-chain DEX): 59.30 USD | +0.10% | agree |
 | Circulating supply | getSupply (RPC): 596.69M SOL | CoinGecko: 596.69M SOL | -0.00% | agree |
 
 ## Protocol development
@@ -225,3 +225,11 @@ Quantities that two independent sources can both see, compared against each othe
 ---
 
 **Data sources (all keyless):** Solana JSON-RPC (mainnet-beta + publicnode fallback), DeFiLlama, CoinGecko (Jupiter/Binance/Coinbase fallbacks), GitHub REST, solana.com & Helius RSS.
+
+⚠️ *Sections served from the previous snapshot due to source errors this run: defi.*
+
+<details><summary>Collection errors this run</summary>
+
+- `defi`: `FetchError('every DeFiLlama endpoint failed: {\'tvl\': \'FetchError("https://api.llama.fi/v2/chains failed after 3 attempts: TimeoutError(\\\'The read operation timed out\\\')")\', \'dex\': \'FetchError("https://api.llama.fi/overview/dexs/solana?excludeTotalDataChartBreakdown=true failed after 3 attempts: TimeoutError(\\\'The read operation timed out\\\')")\', \'fees\': \'FetchError("https://api.llama.fi/overview/fees/solana?dataType=dailyFees&excludeTotalDataChartBreakdown=true failed after 3 attempts: TimeoutError(\\\'The read operation timed out\\\')")\'}')`
+
+</details>
